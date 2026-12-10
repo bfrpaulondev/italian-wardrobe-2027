@@ -1,7 +1,5 @@
-# Italian Wardrobe 2027
+# Italian Wardrobe — Mannequin Board 360
 
-Static personal wardrobe configurator. All 63 combinations are deterministically generated from 3 coats × 7 tops × 3 trousers; the boots are constant. The site includes colour/search filters, favourites, budget editor, accessories, front illustrations and a rotating stylized WebGL mannequin. Three.js is loaded from a pinned CDN; the front illustration remains available if WebGL or the CDN is unavailable.
+Static wardrobe configurator for GitHub Pages. 63 deterministic combinations (3 outerwear × 7 tops × 3 trousers), 14 products, colour/search filters, favourites and editable budget.
 
-The reference image atlas contains AI-generated previews, not actual product photos or a scan of the wearer. Only the first nine looks have a matching reference preview; other looks can receive local session-only photographs. Product IDs and variants derive from the previous selection; prices are editable targets rather than live offers, and listing availability/links have not been independently revalidated.
-
-Run with any static HTTP server, e.g. python -m http.server 8080. Publish the main branch root with GitHub Pages. No build step, backend, or credentials required.
+Version 3 prioritizes the user-supplied five-angle photographic base (0°, 45°, 90°, 135°, 180°), a separate generated studio atlas with two garment silhouettes, dynamic colour previews, angle zoom and look comparison. The reference sheets included in the repository are compressed; users can import higher resolution replacements locally. The photo view uses image colour transformations and does not recreate exact garment cuts, materials, accessories or a real body scan. The existing Three.js mannequin is retained as a separate geometric 360° inspection mode and supports accessory changes, body dimensions and fit notes. Product links are reference IDs, not validated live offers. Original and generated reference images published in this repository are public; local imports are not uploaded. No backend. Run with a local static HTTP server.
